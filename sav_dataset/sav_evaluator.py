@@ -8,6 +8,7 @@
 # and  https://github.com/davisvideochallenge/davis2017-evaluation
 # with their licenses found in the LICENSE_VOS_BENCHMARK and LICENSE_DAVIS files
 # in the sav_dataset directory.
+import utils.session
 from argparse import ArgumentParser
 
 from utils.sav_benchmark import benchmark
